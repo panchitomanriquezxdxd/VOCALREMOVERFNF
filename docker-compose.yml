@@ -1,0 +1,13 @@
+services:
+  fnf-vocalremover:
+    build: .
+    container_name: fnf-vocalremover
+    ports:
+      - "7860:7860"
+    environment:
+      FNF_VOCALREMOVER_MAX_FILE_MB: "150"
+      FNF_VOCALREMOVER_MAX_SECONDS: "900"
+      FNF_VOCALREMOVER_OUTPUT_DIR: /data/jobs
+    volumes:
+      - ./data:/data
+    restart: unless-stopped

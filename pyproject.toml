@@ -1,0 +1,9 @@
+[project]
+name = "fnf-vocalremover"
+version = "1.0.0"
+description = "Web app to split FNF song mixes into Voices.ogg and Inst.ogg."
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+
+[tool.unittest]
+start-directory = "tests"

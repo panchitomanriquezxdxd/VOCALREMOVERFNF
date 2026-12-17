@@ -1,0 +1,15 @@
+{
+  "name": "FNF Vocal Remover",
+  "build": {
+    "dockerfile": "../Dockerfile",
+    "context": ".."
+  },
+  "forwardPorts": [7860],
+  "portsAttributes": {
+    "7860": {
+      "label": "FNF Vocal Remover",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "postStartCommand": "python app.py"
+}
